@@ -6,7 +6,7 @@
 Rules are markdown files the agent reads. The ones marked **every session** are a permanent context
 cost on every request; the path-scoped ones enter the window only when a matching file is touched.
 
-That distinction is the whole context budget: **63% of rule content stays out of the default
+That distinction is the whole context budget: **64% of rule content stays out of the default
 session** because 9 of the 16 rules are path-scoped.
 
 | Rule | Loading | Installed | Covers |
