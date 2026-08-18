@@ -23,7 +23,7 @@ bills mechanical work at the caller's tier, so the harness never leaves it unset
 | `history-tracker` | haiku | low | 10 | needs `audit` or `long` | Inspects and summarizes the agent-run archive in .claude/state/history/ (written automatically by the agent-history hook). |
 | `merge-manager` | opus | high | 20 | always | Merges approved pull requests into the default branch and resolves merge conflicts under delegated authority. |
 | `orchestrator` | opus | high | 60 | always | Mission controller. |
-| `qa-test` | sonnet | medium | 40 | needs `tests` | Writes and runs the automated tests (unit: the unit framework, e2e: the e2e framework) mapped 1:1 to stated acceptance criteria. |
+| `qa-test` | sonnet | medium | 40 | needs `tests` | Writes and runs the automated tests (unit: the unit framework, e2e: the e2e framework) that prove the stated acceptance criteria. |
 | `reviewer` | opus | high | 25 | needs `solo_review` | The merged review gate for small projects - one read-only pass covering both code quality and security before a pull request is opened or merged. |
 | `security-reviewer` | opus | high | 25 | absent when `solo_review` | Reviews a diff for security and privacy - secrets, PII, authn/authz, input validation, injection, dependency risk. |
 | `spec-guardian` | sonnet | medium | 15 | always | Checks a feature or change against the written requirements - FR/NFR, acceptance criteria, business rules. |

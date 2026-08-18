@@ -23,7 +23,7 @@ delete it.
 | `/new-spec-section` | always | Scaffold a specification section following the project's standard BA structure. |
 | `/new-task` | always | Create a task file from the template and register it on the master plan. |
 | `/review-changes` | always | Run code review and security review on the current diff before opening a pull request. |
-| `/scaffold-feature` | always | Create the skeleton of a feature module (entry point, library module, component, failing test). |
+| `/scaffold-feature` | always | Create the skeleton of a feature module (entry point, library module, component). |
 | `/secret-scan` | always | Scan the current changes for secrets and sensitive data before a commit or pull request. |
 | `/seed-db` | needs `db` and `db_seeder` | Seed the local or development database with deterministic synthetic data per the ERD. |
 | `/skill-wire` | always | Wire an installed skill to a roster seat after re-vetting its content - scope match, mandatory content review, invariant refusals, and a changelog record. |
