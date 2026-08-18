@@ -24,6 +24,8 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 | `pr_cli` | a pull-request CLI is available, so commands may call it |
 | `rtk` | install the opt-in rtk wrapper hook |
 | `solo_review` | one merged reviewer seat instead of separate code and security reviewers |
+| `target_codex` | the harness must also run in Codex; recorded so the port step and `/harness-update` know |
+| `target_cursor` | the harness must also run in Cursor; recorded so the port step and `/harness-update` know |
 | `tdd` | test-first delivery; tests are written before the implementation |
 | `terse` | install the terse output-style rule |
 | `tests` | derived: set when either `unit` or `e2e` is chosen |
