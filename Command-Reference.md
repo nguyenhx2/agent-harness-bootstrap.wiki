@@ -15,7 +15,7 @@ delete it.
 | `/db-migration` | needs `db` | Generate a database migration from schema changes, following the ERD and the data dictionary. |
 | `/deploy` | always | Deploy to the hosting target. |
 | `/docs-graph` | always | Build or refresh the DOCS knowledge graph - which documents define which IDs and who references whom - plus the interactive specs-graph.html. |
-| `/harness-toggle` | always | Turn individual rules, commands, or hooks off or back on at runtime - reversibly, with the change recorded and the harness graph refreshed. |
+| `/harness-toggle` | always | Turn individual rules, commands, hooks, or agent seats off or back on at runtime - reversibly, with the change recorded and the harness graph refreshed. |
 | `/harness-tune` | always | Adjust how tight the harness is after bootstrap - deployment rights, deny/ask lists, spawn allowlist, attempt caps - with every change shown as a diff and conf… |
 | `/harness-update` | always | Re-run the harness bootstrap on this repo to pick up new assets, add or retire agents, or re-derive scopes after the codebase changed - reconciling, never clob… |
 | `/implement-fr` | always | Plan and implement a functional requirement end-to-end against its acceptance criteria. |
