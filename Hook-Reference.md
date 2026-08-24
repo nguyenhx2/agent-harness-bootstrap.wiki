@@ -26,6 +26,7 @@ that it blocked. That shipped once.
 | `guard-agent-scope` | PreToolUse | `Edit\|Write` | always |
 | `guard-agent-spawn` | PreToolUse | `Agent\|Task` | always |
 | `guard-main-commit` | PreToolUse | `Bash` | always |
+| `guard-task-scope` | PreToolUse | `Edit\|Write` | always |
 | `protect-adr` | PreToolUse | `Edit\|Write` | always |
 | `protect-secrets` | PreToolUse | `Read\|Edit\|Write\|Bash` | always |
 | `rtk-rewrite` | opt-in | - | needs `rtk` |
@@ -33,6 +34,6 @@ that it blocked. That shipped once.
 
 ### Proving they fire
 
-`python eval/guardrail_eval.py` scaffolds a real harness and fires 107 payloads at it per
-hook flavour, 40 that must be blocked and 67 that must be allowed. Swap every
+`python eval/guardrail_eval.py` scaffolds a real harness and fires 112 payloads at it per
+hook flavour, 44 that must be blocked and 68 that must be allowed. Swap every
 agent from Opus to Haiku and the result is byte-identical.

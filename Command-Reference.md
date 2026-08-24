@@ -21,7 +21,7 @@ delete it.
 | `/implement-fr` | always | Plan and implement a functional requirement end-to-end against its acceptance criteria. |
 | `/new-adr` | always | Create an Architecture Decision Record from the template. |
 | `/new-spec-section` | always | Scaffold a specification section following the project's standard BA structure. |
-| `/new-task` | always | Create a task file from the template and register it on the master plan. |
+| `/new-task` | always | Create a task file from the template and register it on the master plan, after the user confirms it should exist. |
 | `/review-changes` | always | Run code review and security review on the current diff before opening a pull request. |
 | `/scaffold-feature` | always | Create the skeleton of a feature module (entry point, library module, component). |
 | `/secret-scan` | always | Scan the current changes for secrets and sensitive data before a commit or pull request. |
