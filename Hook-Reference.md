@@ -34,6 +34,6 @@ that it blocked. That shipped once.
 
 ### Proving they fire
 
-`python eval/guardrail_eval.py` scaffolds a real harness and fires 112 payloads at it per
-hook flavour, 44 that must be blocked and 68 that must be allowed. Swap every
+`python eval/guardrail_eval.py` scaffolds a real harness and fires 122 payloads at it per
+hook flavour, 50 that must be blocked and 72 that must be allowed. Swap every
 agent from Opus to Haiku and the result is byte-identical.
