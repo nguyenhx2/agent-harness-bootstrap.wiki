@@ -21,19 +21,34 @@ that it blocked. That shipped once.
 | Hook | Event | Matches tools | Installed |
 |---|---|---|---|
 | `agent-history` | SubagentStop | `*` | always |
+| `agent-trace` | opt-in | - | needs `long` |
 | `check-commit-msg` | PreToolUse | `Bash` | always |
+| `compact-checkpoint` | opt-in | - | needs `long` |
+| `docs-links` | opt-in | - | needs `purpose_docs` |
 | `graph-stale` | PostToolUse | `Edit\|Write` | always |
 | `guard-agent-scope` | PreToolUse | `Edit\|Write` | always |
 | `guard-agent-spawn` | PreToolUse | `Agent\|Task` | always |
+| `guard-board` | PreToolUse | `Edit\|Write` | always |
+| `guard-config` | opt-in | - | needs `hooks_strict` |
+| `guard-deps` | opt-in | - | needs `hooks_strict` and `purpose_code` |
+| `guard-destructive` | PreToolUse | `Bash\|PowerShell` | always |
+| `guard-egress` | opt-in | - | needs `hooks_strict` |
+| `guard-large-file` | opt-in | - | needs `hooks_strict` |
 | `guard-main-commit` | PreToolUse | `Bash` | always |
+| `guard-migration` | opt-in | - | needs `db` |
 | `guard-task-scope` | PreToolUse | `Edit\|Write` | always |
 | `protect-adr` | PreToolUse | `Edit\|Write` | always |
 | `protect-secrets` | PreToolUse | `Read\|Edit\|Write\|Bash` | always |
+| `research-sources` | opt-in | - | needs `purpose_research` |
+| `retry-budget` | opt-in | - | needs `long` |
 | `rtk-rewrite` | opt-in | - | needs `rtk` |
+| `secret-guard` | opt-in | - | needs `hooks_strict` |
+| `session-context` | opt-in | - | needs `long` |
 | `specs-reminder` | PostToolUse | `Edit\|Write` | always |
+| `stop-evidence` | opt-in | - | needs `hooks_strict` |
 
 ### Proving they fire
 
-`python eval/guardrail_eval.py` scaffolds a real harness and fires 122 payloads at it per
-hook flavour, 50 that must be blocked and 72 that must be allowed. Swap every
-agent from Opus to Haiku and the result is byte-identical.
+`python eval/guardrail_eval.py` scaffolds a real harness and fires 250 payloads at it per
+hook flavour, 101 that must be blocked and 149 that must be allowed. No model is
+consulted when a hook decides, so the result cannot depend on which model an agent runs.

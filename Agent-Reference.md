@@ -3,7 +3,7 @@
 
 # Agent reference
 
-The seats this harness can install. **A run installs between 7 and 15 of them**,
+The seats this harness can install. **A run installs between 3 and 17 of them**,
 decided by the contract and by what the codebase analysis found, plus one `dev-agent` per module
 that actually exists. Never all of them by default: see [[Tailored Build]].
 
@@ -12,22 +12,24 @@ bills mechanical work at the caller's tier, so the harness never leaves it unset
 
 | Seat | Model | Effort | maxTurns | Installed | What it is for |
 |---|---|---|---|---|---|
-| `ba-analyst` | sonnet | high | 40 | always | Writes and edits the specification set in docs/specs/ and the PRDs in docs/requirements/. |
-| `brainstormer` | sonnet | high | 20 | needs `long` | Structured brainstorming for an open business or technical decision - frames it, diverges to options, scores a trade-off matrix, recommends. |
-| `code-reviewer` | opus | high | 25 | absent when `solo_review` | Reviews a branch diff against coding standards and project rules. |
+| `ba-analyst` | sonnet | high | 40 | needs `purpose_code` | Writes and edits the specification set in docs/specs/ and the PRDs in docs/requirements/. |
+| `checker` | opus | high | 25 | needs `checker` | Read-only check of a finished deliverable before it is relied on - every claim traced to a source that says it, a red-team pass that attacks the reco… |
+| `code-reviewer` | opus | high | 25 | needs `purpose_code`; absent when `solo_review` | Reviews a branch diff against coding standards and project rules. |
 | `data-modeler` | sonnet | high | 40 | needs `db` | Designs and modifies the the ORM schema and its migrations, per the ERD and the data dictionary. |
 | `db-engineer` | sonnet | medium | 40 | needs `db` and `db_engineer` | Database operations - applies and troubleshoots migrations, tunes queries and indexes, checks integrity, manages the local DB environment. |
 | `db-seeder` | haiku | low | 15 | needs `db` and `db_seeder` | Seeds the local or dev database with deterministic synthetic data. |
-| `debugger` | opus | xhigh | 30 | always | Root-cause diagnosis of failing CI jobs, failing tests, runtime errors, and environment problems. |
-| `devops` | sonnet | medium | 40 | always | CI/CD (CI), environments, infrastructure, and gated releases to the hosting target. |
+| `debugger` | opus | xhigh | 30 | needs `purpose_code` | Root-cause diagnosis of failing CI jobs, failing tests, runtime errors, and environment problems. |
+| `devops` | sonnet | medium | 40 | needs `purpose_code` | CI/CD (CI), environments, infrastructure, and gated releases to the hosting target. |
 | `history-tracker` | haiku | low | 10 | needs `audit` or `long` | Inspects and summarizes the agent-run archive in .claude/state/history/ (written automatically by the agent-history hook). |
-| `merge-manager` | opus | high | 20 | always | Merges approved pull requests into the default branch and resolves merge conflicts under delegated authority. |
-| `orchestrator` | opus | high | 60 | always | Mission controller for cross-domain work. |
+| `merge-manager` | opus | medium | 20 | needs `merge_gate` | Merges approved pull requests into the default branch and resolves merge conflicts under delegated authority. |
+| `orchestrator` | opus | high | 60 | always | Mission controller for Guarded work - plans and decomposes a request that needs two or more seats in a dependent order, or touches schema, auth, mone… |
 | `qa-test` | sonnet | medium | 40 | needs `tests` | Writes and runs the automated tests (unit: the unit framework, e2e: the e2e framework) that prove the stated acceptance criteria. |
+| `researcher` | sonnet | medium | 40 | needs `long` or `purpose_research` or `purpose_strategy` | Answers a stated question with cited evidence - gathers sources, records findings with their provenance, and writes the synthesis under docs/. |
 | `reviewer` | opus | high | 25 | needs `solo_review` | The merged review gate for small projects - one read-only pass over a branch diff covering both code quality and security. |
-| `security-reviewer` | opus | high | 25 | absent when `solo_review` | Reviews a branch diff for security and privacy - secrets, PII, authn/authz, input validation, injection, dependency risk. |
-| `spec-guardian` | sonnet | medium | 15 | always | Checks a feature or change against the written requirements - FR/NFR, acceptance criteria, business rules. |
-| `tech-researcher` | sonnet | medium | 20 | needs `long` | Technology research and evaluation with cited evidence - libraries, providers, approaches - against this project's constraints. |
+| `security-reviewer` | opus | high | 25 | needs `purpose_code`; absent when `solo_review` | Reviews a branch diff for security and privacy - secrets, PII, authn/authz, input validation, injection, dependency risk. |
+| `spec-guardian` | sonnet | medium | 15 | needs `purpose_code` | Checks a feature or change against the written requirements - FR/NFR, acceptance criteria, business rules. |
+| `strategist` | opus | high | 30 | needs `long` or `purpose_strategy` | Frames an open decision, lays out genuinely distinct options, scores a trade-off matrix and writes the recommendation as a decision memo or an ADR dr… |
+| `writer` | sonnet | medium | 40 | needs `purpose_docs` | Writes and edits this repository's documentation - new pages, restructures, corrections, style passes - from a stated source of truth. |
 
 ### Reviewers hold no write tools
 

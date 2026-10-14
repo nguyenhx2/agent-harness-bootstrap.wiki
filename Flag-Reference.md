@@ -18,10 +18,17 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 | `db_seeder` | split out a dedicated seeding seat and the seed command |
 | `ddd` | domain-driven delivery; shared language and bounded contexts |
 | `deploy_ask` | deployment is gated behind an explicit human confirmation |
+| `e2e` | agents automate end-to-end tests |
+| `hooks_strict` | the strict hooks: secrets in prompts and output, config weakening, egress, large files, dependencies, evidence on stop |
 | `light` | minimal ceremony; no methodology rule, review gate kept |
-| `long` | long-lived project; adds the Tier 3 seats (brainstormer, tech-researcher, history-tracker) |
+| `long` | long-lived project; adds strategist, researcher and history-tracker, plus the checkpoint, session-context, retry-budget and trace hooks |
+| `merge_gate` | a delegated merge-manager seat for a steady stream of parallel pull requests |
 | `posix` | ship `.sh` hooks and register them for bash |
 | `pr_cli` | a pull-request CLI is available, so commands may call it |
+| `purpose_code` | the repo builds software; the default when no purpose is given |
+| `purpose_docs` | the repo produces documentation; fields writer and checker |
+| `purpose_research` | the repo produces research; fields researcher and checker, no code tooling |
+| `purpose_strategy` | the repo produces strategy work; fields strategist, researcher and checker |
 | `rtk` | install the opt-in rtk wrapper hook |
 | `solo_review` | one merged reviewer seat instead of separate code and security reviewers |
 | `target_codex` | the harness must also run in Codex; recorded so the port step and `/harness-update` know |
@@ -35,6 +42,6 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 
 ### Seeing the effect
 
-Scaffold with the leanest answers and you get 7 seats. Answer yes to databases, tests and
-a long-lived project and you get 15. The range is computed from the scaffolder's own
+Scaffold with the leanest answers and you get 3 seats. Answer yes to databases, tests and
+a long-lived project and you get 17. The range is computed from the scaffolder's own
 selection logic, so it cannot drift: see `scripts/check_numbers.py`.
