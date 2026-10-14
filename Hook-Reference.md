@@ -22,7 +22,7 @@ that it blocked. That shipped once.
 |---|---|---|---|
 | `agent-history` | SubagentStop | `*` | always |
 | `agent-trace` | opt-in | - | needs `long` |
-| `check-commit-msg` | PreToolUse | `Bash` | always |
+| `check-commit-msg` | PreToolUse | `Bash`, `PowerShell` | always |
 | `compact-checkpoint` | opt-in | - | needs `long` |
 | `docs-links` | opt-in | - | needs `purpose_docs` |
 | `graph-stale` | PostToolUse | `Edit\|Write` | always |
@@ -34,11 +34,11 @@ that it blocked. That shipped once.
 | `guard-destructive` | PreToolUse | `Bash\|PowerShell` | always |
 | `guard-egress` | opt-in | - | needs `hooks_strict` |
 | `guard-large-file` | opt-in | - | needs `hooks_strict` |
-| `guard-main-commit` | PreToolUse | `Bash` | always |
+| `guard-main-commit` | PreToolUse | `Bash`, `PowerShell` | always |
 | `guard-migration` | opt-in | - | needs `db` |
 | `guard-task-scope` | PreToolUse | `Edit\|Write` | always |
 | `protect-adr` | PreToolUse | `Edit\|Write` | always |
-| `protect-secrets` | PreToolUse | `Read\|Edit\|Write\|Bash` | always |
+| `protect-secrets` | PreToolUse | `Read\|Edit\|Write\|Bash\|PowerShell` | always |
 | `research-sources` | opt-in | - | needs `purpose_research` |
 | `retry-budget` | opt-in | - | needs `long` |
 | `rtk-rewrite` | opt-in | - | needs `rtk` |
@@ -49,6 +49,6 @@ that it blocked. That shipped once.
 
 ### Proving they fire
 
-`python eval/guardrail_eval.py` scaffolds a real harness and fires 250 payloads at it per
-hook flavour, 101 that must be blocked and 149 that must be allowed. No model is
+`python eval/guardrail_eval.py` scaffolds a real harness and fires 266 payloads at it per
+hook flavour, 110 that must be blocked and 156 that must be allowed. No model is
 consulted when a hook decides, so the result cannot depend on which model an agent runs.
