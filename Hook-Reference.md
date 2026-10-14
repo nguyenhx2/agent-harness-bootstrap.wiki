@@ -38,6 +38,7 @@ that it blocked. That shipped once.
 | `guard-migration` | opt-in | - | needs `db` |
 | `guard-task-scope` | PreToolUse | `Edit\|Write` | always |
 | `protect-adr` | PreToolUse | `Edit\|Write` | always |
+| `protect-harness` | not registered | - | always |
 | `protect-secrets` | PreToolUse | `Read\|Edit\|Write\|Bash\|PowerShell` | always |
 | `research-sources` | opt-in | - | needs `purpose_research` |
 | `retry-budget` | opt-in | - | needs `long` |
@@ -49,6 +50,6 @@ that it blocked. That shipped once.
 
 ### Proving they fire
 
-`python eval/guardrail_eval.py` scaffolds a real harness and fires 290 payloads at it per
-hook flavour, 123 that must be blocked and 167 that must be allowed. No model is
+`python eval/guardrail_eval.py` scaffolds a real harness and fires 312 payloads at it per
+hook flavour, 134 that must be blocked and 178 that must be allowed. No model is
 consulted when a hook decides, so the result cannot depend on which model an agent runs.
