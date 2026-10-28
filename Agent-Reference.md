@@ -22,7 +22,7 @@ bills mechanical work at the caller's tier, so the harness never leaves it unset
 | `devops` | sonnet | medium | 40 | needs `purpose_code` | CI/CD (CI), environments, infrastructure, and gated releases to the hosting target. |
 | `history-tracker` | haiku | low | 10 | needs `audit` or `long` | Inspects and summarizes the agent-run archive in .claude/state/history/ (written automatically by the agent-history hook). |
 | `merge-manager` | opus | medium | 20 | needs `merge_gate` | Merges approved pull requests into the default branch and resolves merge conflicts under delegated authority. |
-| `orchestrator` | opus | high | 60 | always | Mission controller for Guarded work - plans and decomposes a request that needs two or more seats in a dependent order, or touches schema, auth, mone… |
+| `orchestrator` | opus | high | 60 | always | Opt-in mission controller - runs only when the user asks for it, for a mission across several domains or repositories. |
 | `qa-test` | sonnet | medium | 40 | needs `tests` | Writes and runs the automated tests (unit: the unit framework, e2e: the e2e framework) that prove the stated acceptance criteria. |
 | `researcher` | sonnet | medium | 40 | needs `long` or `purpose_research` or `purpose_strategy` | Answers a stated question with cited evidence - gathers sources, records findings with their provenance, and writes the synthesis under docs/. |
 | `reviewer` | opus | high | 25 | needs `solo_review` | The merged review gate for small projects - one read-only pass over a branch diff covering both code quality and security. |
