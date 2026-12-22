@@ -16,6 +16,7 @@ delete it.
 | `/db-migration` | needs `db` | Generate a database migration from schema changes, following the ERD and the data dictionary. |
 | `/deploy` | needs `purpose_code` | Deploy to the hosting target. |
 | `/docs-graph` | always | Check DOCS traceability - which documents define which IDs, who references them, and which IDs are orphaned. |
+| `/gates` | needs `ci` | Run the pipeline gates locally, or prove that each one can still fail. |
 | `/harness-toggle` | always | Turn individual rules, commands, hooks, or agent seats off or back on at runtime - reversibly, with the change recorded and the harness graph refreshed.Turn on… |
 | `/harness-tune` | always | Tune the harness from evidence - the run archive, blocks, denials, retry hits and the assessment - with a short ranked set of changes, asked once, each re-chec… |
 | `/harness-update` | always | Re-run the harness bootstrap on this repo to pick up new assets, add or retire agents, or re-derive scopes after the codebase changed - reconciling, never clob… |

@@ -13,6 +13,14 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 |---|---|
 | `ai` | the project calls a model at run time; installs the AI-governance surface |
 | `audit` | read-only mode: agents analyse but never modify the source |
+| `ci` |  |
+| `ci_deploy` |  |
+| `ci_github` |  |
+| `ci_gitlab` |  |
+| `ci_go` |  |
+| `ci_py` |  |
+| `ci_rust` |  |
+| `ci_ts` |  |
 | `db` | the project has a database; installs the data-model rule and the data-modeler seat |
 | `db_engineer` | split out a dedicated database engineer seat |
 | `db_seeder` | split out a dedicated seeding seat and the seed command |
