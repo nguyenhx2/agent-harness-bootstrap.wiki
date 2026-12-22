@@ -19,10 +19,13 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 | `ddd` | domain-driven delivery; shared language and bounded contexts |
 | `deploy_ask` | deployment is gated behind an explicit human confirmation |
 | `e2e` | agents automate end-to-end tests |
+| `gh_sync` |  |
+| `gh_sync_ci` |  |
 | `hooks_strict` | the strict hooks: secrets in prompts and output, config weakening, egress, large files, dependencies, evidence on stop |
 | `light` | minimal ceremony; no methodology rule, review gate kept |
 | `long` | long-lived project; adds strategist, researcher and history-tracker, plus the checkpoint, session-context, retry-budget and trace hooks |
 | `merge_gate` | a delegated merge-manager seat for a steady stream of parallel pull requests |
+| `mixed_os` | a team on more than one OS: ship both hook flavors and register each hook through a launcher that picks the flavor per machine |
 | `posix` | ship `.sh` hooks and register them for bash |
 | `pr_cli` | a pull-request CLI is available, so commands may call it |
 | `purpose_code` | the repo builds software; the default when no purpose is given |

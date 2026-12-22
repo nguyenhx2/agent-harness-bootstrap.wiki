@@ -50,6 +50,6 @@ that it blocked. That shipped once.
 
 ### Proving they fire
 
-`python eval/guardrail_eval.py` scaffolds a real harness and fires 314 payloads at it per
-hook flavour, 134 that must be blocked and 180 that must be allowed. No model is
+`python eval/guardrail_eval.py` scaffolds a real harness and fires 569 payloads at it per
+hook flavour, 326 that must be blocked and 243 that must be allowed. No model is
 consulted when a hook decides, so the result cannot depend on which model an agent runs.
