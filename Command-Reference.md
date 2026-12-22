@@ -8,7 +8,7 @@ delete it.
 
 | Command | Installed | What it does |
 |---|---|---|
-| `/agent-permissions` | always | Grant or revoke one tool on one roster seat, keeping reviewers read-only and spawning with the orchestrator. |
+| `/agent-permissions` | always | Grant or revoke one tool on one roster seat, keeping reviewers read-only and spawning with the orchestrator.spawning out of every seat.spawning with the orches… |
 | `/board-audit` | always | Find orphaned, stale, and loop-suspect work - Active tasks nobody is driving, finished subagent runs nobody logged, worktrees and branches the board does not k… |
 | `/board-sync` | needs `gh_sync` | Compare the task board with its GitHub Project, explain every conflict, and sync only when asked. |
 | `/brainstorm` | needs `long` | Run a structured brainstorming session on a decision or a feature idea. |
@@ -17,7 +17,7 @@ delete it.
 | `/deploy` | needs `purpose_code` | Deploy to the hosting target. |
 | `/docs-graph` | always | Check DOCS traceability - which documents define which IDs, who references them, and which IDs are orphaned. |
 | `/gates` | needs `ci` | Run the pipeline gates locally, or prove that each one can still fail. |
-| `/harness-toggle` | always | Turn individual rules, commands, hooks, or agent seats off or back on at runtime - reversibly, with the change recorded and the harness graph refreshed.Turn on… |
+| `/harness-toggle` | always | Turn individual rules, commands, hooks, or agent seats off or back on at runtime - reversibly, with the change recorded.Turn one rule, command, hook, or agent… |
 | `/harness-tune` | always | Tune the harness from evidence - the run archive, blocks, denials, retry hits and the assessment - with a short ranked set of changes, asked once, each re-chec… |
 | `/harness-update` | always | Re-run the harness bootstrap on this repo to pick up new assets, add or retire agents, or re-derive scopes after the codebase changed - reconciling, never clob… |
 | `/implement-fr` | needs `purpose_code` | Plan and implement a functional requirement end-to-end against its acceptance criteria. |
@@ -30,9 +30,10 @@ delete it.
 | `/secret-scan` | always | Scan the current changes for secrets and sensitive data before a commit or pull request. |
 | `/seed-db` | needs `db` and `db_seeder` | Seed the local or development database with deterministic synthetic data per the ERD. |
 | `/skill-wire` | always | Wire an installed or new skill to a roster seat after re-vetting its content, with a skills preload entry and a changelog record. |
+| `/spec-lock` | needs `purpose_code`; absent when `team_pack` | Lock an FR's scope and acceptance criteria before code is written, and record the lock in the task file. |
 | `/sync-context` | always | Update docs/context (glossary, business rules, known issues, tool changelog) from recent changes. |
 | `/task-resume` | always | Resume a task from its checkpoint after a compaction or in a new session. |
-| `/test` | needs `tests` | Run lint and the test layers this change needs, and report each failure with its owning agent. |
+| `/test` | needs `tests` | Run lint and the test layers this change needs, and report each failure with its owning agentthe area that owns it. |
 
 ### Turning things off
 

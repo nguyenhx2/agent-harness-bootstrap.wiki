@@ -6,14 +6,15 @@
 Rules are markdown files the agent reads. The ones marked **every session** are a permanent context
 cost on every request; the path-scoped ones enter the window only when a matching file is touched.
 
-That distinction is the whole context budget: **66% of rule content stays out of the default
-session** because 10 of the 17 rules are path-scoped.
+That distinction is the whole context budget: **67% of rule content stays out of the default
+session** because 11 of the 18 rules are path-scoped.
 
 | Rule | Loading | Installed | Covers |
 |---|---|---|---|
 | `00-overview` | **every session** | always | Overview |
 | `agent-guardrails` | **every session** | always | Agent guardrails |
 | `ai-governance` | **every session** | needs `ai` | AI governance |
+| `ci` | path-scoped | needs `purpose_code`; absent when `team_pack` | CI and the pipeline |
 | `code-quality` | path-scoped | always | Code quality, while writing |
 | `conventional-commits` | **every session** | always | Conventional commits |
 | `data-model` | path-scoped | needs `db` | Data model |
