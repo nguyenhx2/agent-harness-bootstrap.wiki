@@ -43,8 +43,10 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 | `rtk` | install the opt-in rtk wrapper hook |
 | `solo_review` | accepted and ignored: one merged reviewer is the default, and `split_review` alone changes it |
 | `split_review` | separate code and security reviewers instead of the merged reviewer |
+| `target_antigravity` | the harness must also run in Antigravity; recorded so the port step and `/harness-update` know |
 | `target_codex` | the harness must also run in Codex; recorded so the port step and `/harness-update` know |
 | `target_cursor` | the harness must also run in Cursor; recorded so the port step and `/harness-update` know |
+| `target_opencode` | the harness must also run in OpenCode, where nothing blocks a call; recorded so the port step and `/harness-update` know |
 | `tdd` | test-first delivery; tests are written before the implementation |
 | `team_pack` | the opt-in seats: orchestrator, spec-guardian, debugger, devops, ba-analyst, qa-test, data-modeler, dev agents |
 | `terse` | install the terse output-style rule |
