@@ -3,15 +3,15 @@
 
 # Agent reference
 
-The seats this harness can install. **A run installs between 1 and 17 of them**,
+The agents this harness can install. **A run installs between 1 and 17 of them**,
 decided by the repository's purpose and the answers. A code repository gets one, the read-only
-`reviewer`; the seats gated by `team_pack` are the opt-in pack, with one `dev-agent` per module
+`reviewer`; the agents gated by `team_pack` are the opt-in pack, with one `dev-agent` per module
 that actually exists. Never all of them by default: see [[Tailored Build]].
 
-Every seat carries an explicit `model` and `effort`. An unset model means `inherit`, which silently
+Every agent carries an explicit `model` and `effort`. An unset model means `inherit`, which silently
 bills mechanical work at the caller's tier, so the harness never leaves it unset.
 
-| Seat | Model | Effort | maxTurns | Installed | What it is for |
+| Agent | Model | Effort | maxTurns | Installed | What it is for |
 |---|---|---|---|---|---|
 | `ba-analyst` | sonnet | high | 40 | needs `purpose_code` and `team_pack` | Writes and edits the specification set in docs/specs/ and the PRDs in docs/requirements/. |
 | `checker` | opus | high | 25 | needs `checker` | Read-only check of a finished deliverable before it is relied on - every claim traced to a source that says it, a red-team pass that attacks the reco… |
@@ -37,8 +37,8 @@ bills mechanical work at the caller's tier, so the harness never leaves it unset
 `reviewer`, or `code-reviewer` and `security-reviewer` under `split_review`, have
 no `Edit` and no `Write`. Not "usually" - none. A reviewer that can edit is not a review gate.
 
-### The template seat
+### The template agent
 
 `dev-agent.md` is not in the table because it is a template. With the team pack it is instantiated
-once per module with that module's real paths as its scope. A module with no seat, or a seat with no module, is a finding in
+once per module with that module's real paths as its scope. A module with no agent, or an agent with no module, is a finding in
 `harness-view assess`.

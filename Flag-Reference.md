@@ -21,9 +21,9 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 | `ci_py` |  |
 | `ci_rust` |  |
 | `ci_ts` |  |
-| `db` | the project has a database; installs the data-model rule and `/db-migration`, and with `team_pack` the data-modeler seat |
-| `db_engineer` | split out a dedicated database engineer seat |
-| `db_seeder` | split out a dedicated seeding seat and the seed command |
+| `db` | the project has a database; installs the data-model rule and `/db-migration`, and with `team_pack` the data-modeler agent |
+| `db_engineer` | split out a dedicated database engineer agent |
+| `db_seeder` | split out a dedicated seeding agent and the seed command |
 | `ddd` | domain-driven delivery; shared language and bounded contexts |
 | `deploy_ask` | deployment is gated behind an explicit human confirmation |
 | `e2e` | agents automate end-to-end tests |
@@ -32,7 +32,7 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 | `hooks_strict` | the strict hooks: secrets in prompts and output, config weakening, egress, large files, dependencies, evidence on stop |
 | `light` | minimal ceremony; no methodology rule, review gate kept |
 | `long` | long-lived project; adds strategist, researcher and history-tracker, plus the checkpoint, session-context, retry-budget and trace hooks |
-| `merge_gate` | a delegated merge-manager seat for a steady stream of parallel pull requests; needs `team_pack` |
+| `merge_gate` | a delegated merge-manager agent for a steady stream of parallel pull requests; needs `team_pack` |
 | `mixed_os` | a team on more than one OS: ship both hook flavors and register each hook through a launcher that picks the flavor per machine |
 | `posix` | ship `.sh` hooks and register them for bash |
 | `pr_cli` | a pull-request CLI is available, so commands may call it |
@@ -48,7 +48,7 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 | `target_cursor` | the harness must also run in Cursor; recorded so the port step and `/harness-update` know |
 | `target_opencode` | the harness must also run in OpenCode, where nothing blocks a call; recorded so the port step and `/harness-update` know |
 | `tdd` | test-first delivery; tests are written before the implementation |
-| `team_pack` | the opt-in seats: orchestrator, spec-guardian, debugger, devops, ba-analyst, qa-test, data-modeler, dev agents |
+| `team_pack` | the opt-in agents: orchestrator, spec-guardian, debugger, devops, ba-analyst, qa-test, data-modeler, dev agents |
 | `terse` | install the terse output-style rule |
 | `tests` | derived: set when either `unit` or `e2e` is chosen |
 | `ui` | the project has a frontend; installs the frontend rule and UI-aware guidance |
@@ -57,6 +57,6 @@ on an unknown flag, so a typo fails loudly instead of silently dropping a sectio
 
 ### Seeing the effect
 
-Scaffold with the leanest answers and you get 1 seat. Answer yes to the team pack,
+Scaffold with the leanest answers and you get 1 agent. Answer yes to the team pack,
 databases, tests and a long-lived project and you get up to 17. The range is computed from the scaffolder's own
 selection logic, so it cannot drift: see `scripts/check_numbers.py`.
